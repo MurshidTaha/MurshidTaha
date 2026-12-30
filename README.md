@@ -1,4 +1,4 @@
-<a href="https://tahagillani.me"><img src="assets/hero.png" alt="Muhammad Taha — software developer and computer science undergraduate at UET Taxila, working on applied AI, full-stack development and systems. Open to internships." width="100%" /></a>
+<a href="https://tahagillani.me"><img src="assets/hero.png" alt="Muhammad Taha — AI software developer and computer science undergraduate at UET Taxila, working on applied AI, full-stack development and systems. Open to internships." width="100%" /></a>
 
 <p align="center">
   <a href="https://tahagillani.me"><strong>Website ↗</strong></a> &nbsp;·&nbsp;
@@ -10,13 +10,13 @@
 
 ## Flagship AI systems
 
-I build AI software with reproducible evaluations, browser-local inference and evidence-driven workflows.
+I’m Muhammad Taha, an AI software developer in Pakistan and computer science undergraduate at UET Taxila. My work focuses on AI development, retrieval-augmented generation, local inference, developer tools and full-stack software engineering. I document systems, architecture and reproducible tests on my [official portfolio](https://tahagillani.me/).
 
 | System | Engineering milestone | Explore |
 |---|---|---|
-| **RetrievalLab** | MiniLM achieved 93.75% Recall@3 vs 65.63% BM25 on 16 labeled synthetic queries. | [Live](https://retrievallab-five.vercel.app/) · [Source & architecture](https://github.com/MurshidTaha/RetrievalLab) |
-| **CodeAtlas** | Real 384-dimensional semantic code search, source navigation and symbol references. | [Live](https://codeatlas-tau-nine.vercel.app/) · [Source & architecture](https://github.com/MurshidTaha/CodeAtlas) |
-| **OpsLens** | Real semantic runbook retrieval, structured incident analysis and evidence export. | [Live](https://opslens-jade.vercel.app/) · [Source & architecture](https://github.com/MurshidTaha/OpsLens) |
+| **RetrievalLab** | MiniLM achieved 93.75% Recall@3 vs 65.63% BM25 on 16 labeled synthetic queries. | [Live](https://retrievallab-five.vercel.app/) · [Case study](https://tahagillani.me/projects/retrievallab) · [Source](https://github.com/MurshidTaha/RetrievalLab) |
+| **CodeAtlas** | Real 384-dimensional semantic code search, source navigation and symbol references. | [Live](https://codeatlas-tau-nine.vercel.app/) · [Case study](https://tahagillani.me/projects/codeatlas) · [Source](https://github.com/MurshidTaha/CodeAtlas) |
+| **OpsLens** | Real semantic runbook retrieval, structured incident analysis and evidence export. | [Live](https://opslens-jade.vercel.app/) · [Case study](https://tahagillani.me/projects/opslens) · [Source](https://github.com/MurshidTaha/OpsLens) |
 
 ## Featured projects
 
@@ -28,7 +28,7 @@ Explore working applications, source code and documented engineering milestones.
 <a href="https://documind.pythonanywhere.com/"><img src="assets/documind.png" alt="DocuMind document workspace showing source citations and an answer" width="100%" /></a>
 <h3>DocuMind</h3>
 <p>Document intelligence with retrieval, contextual answers, source citations, OCR and configurable AI providers.</p>
-<p><sub><b>PYTHON · FLASK · RAG · OCR</b></sub></p>
+<p><sub><b>PYTHON · FASTAPI · RAG · OCR</b></sub></p>
 <p><a href="https://documind.pythonanywhere.com/"><strong>Live application ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/MurshidTaha/DocuMind">Source code</a></p>
 </td>
 <td width="50%" valign="top">
