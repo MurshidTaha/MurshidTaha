@@ -8,6 +8,16 @@
   <a href="mailto:muhammadtahashahgillani@gmail.com">Contact ↗</a>
 </p>
 
+## Flagship AI systems
+
+I build AI software with reproducible evaluations, browser-local inference and evidence-driven workflows.
+
+| System | Engineering milestone | Explore |
+|---|---|---|
+| **RetrievalLab** | MiniLM achieved 93.75% Recall@3 vs 65.63% BM25 on 16 labeled synthetic queries. | [Live](https://retrievallab-five.vercel.app/) · [Source & architecture](https://github.com/MurshidTaha/RetrievalLab) |
+| **CodeAtlas** | Real 384-dimensional semantic code search, source navigation and symbol references. | [Live](https://codeatlas-tau-nine.vercel.app/) · [Source & architecture](https://github.com/MurshidTaha/CodeAtlas) |
+| **OpsLens** | Real semantic runbook retrieval, structured incident analysis and evidence export. | [Live](https://opslens-jade.vercel.app/) · [Source & architecture](https://github.com/MurshidTaha/OpsLens) |
+
 ## Featured projects
 
 Explore working applications, source code and documented engineering milestones.
